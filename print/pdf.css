@@ -33,23 +33,23 @@ p, h1 { margin: 0; }
 .pdf-seal .seal-mono i { font-family: 'Pinyon Script', cursive; font-style: normal; font-size: 1.4em; margin: 0 0.1em; }
 .pdf-seal svg { width: 100%; height: 100%; display: block; }
 
-.body { padding: 0 14mm; margin-top: -1mm; }
-.name { font-family: 'Pinyon Script', cursive; font-weight: 400; font-size: 25pt; line-height: 1.12; color: #5e1622; }
-.rel { font-size: 9.5pt; line-height: 1.35; margin-top: 0.6mm; }
+.body { padding: 0 14mm; margin-top: 4mm; }
+.name { font-family: 'Pinyon Script', cursive; font-weight: 400; font-size: 28pt; line-height: 1.12; color: #5e1622; }
+.rel { font-size: 10.5pt; line-height: 1.35; margin-top: 0.6mm; }
 .rel span { font-style: italic; color: #8a5a60; }
 .amp { font-family: 'Pinyon Script', cursive; font-size: 19pt; color: #7a2331; line-height: 1.1; margin: 1mm 0 0.5mm; }
-.date { display: flex; align-items: center; justify-content: center; gap: 4mm; margin-top: 4.5mm; }
+.date { display: flex; align-items: center; justify-content: center; gap: 4mm; margin-top: 8mm; }
 .side { font-size: 7.6pt; letter-spacing: 0.24em; text-transform: uppercase; border-top: 0.25mm solid rgba(94, 22, 34, 0.45); border-bottom: 0.25mm solid rgba(94, 22, 34, 0.45); padding: 1.2mm 0; min-width: 27mm; }
-.big { font-size: 30pt; line-height: 1; font-weight: 500; color: #5e1622; }
+.big { font-size: 36pt; line-height: 1; font-weight: 500; color: #5e1622; }
 .time { font-family: 'Pinyon Script', cursive; font-size: 16pt; color: #5e1622; margin-top: 0.8mm; }
-.venue-name { font-size: 11.5pt; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin-top: 2.4mm; color: #5e1622; }
+.venue-name { font-size: 11.5pt; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin-top: 6mm; color: #5e1622; }
 .venue-line { font-size: 9.5pt; font-style: italic; color: #8a5a60; }
 .kids { display: flex; justify-content: center; gap: 1.2mm; margin: 3.2mm auto 0; background: #1d1a19; padding: 1.2mm; width: max-content; }
 .kids img { width: 16.5mm; height: 21.5mm; object-fit: cover; object-position: 50% 30%; display: block; }
 .cta {
   display: inline-block;
-  margin-top: 3.6mm;
-  padding: 2.4mm 6mm;
+  margin-top: 10mm;
+  padding: 2.8mm 7mm;
   border-radius: 10mm;
   background: #5e1622;
   color: #f6efe4;

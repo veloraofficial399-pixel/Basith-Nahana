@@ -57,9 +57,6 @@ export const text = {
 }
 
 export const photos = {
-  groomKid: '/images/bn/groom-kid.webp',
-  brideKid: '/images/bn/bride-kid.webp',
-  groomBaby: '/images/bn/groom-baby.webp',
+  kidsTogether: '/images/bn/kids-together.webp',
   couple: '/images/bn/couple.webp',
-  coupleBw: '/images/bn/couple-bw.webp',
 }

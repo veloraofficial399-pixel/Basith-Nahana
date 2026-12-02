@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react'
 import { LaceFlap, Seal } from './Ornaments.jsx'
-import { couple, event, photos } from '../data/wedding.js'
+import { couple, event } from '../data/wedding.js'
 
 // Opening screen: burgundy lace envelope. Tap -> seal lifts, flap opens,
-// a "Save the Date" card and a B&W photo slide out, then the invitation shows.
+// a "Save the Date" card slides out and grows into the first page of the invitation.
 export default function Envelope({ onOpen, onDone }) {
   const [stage, setStage] = useState('closed') // closed -> opening -> out -> leaving
 
@@ -42,6 +42,7 @@ export default function Envelope({ onOpen, onDone }) {
         <div className="env-liner" />
 
         <div className="env-card">
+          <p className="ec-bis">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
           <p className="ec-kicker">The Nikah of</p>
           <p className="ec-save">Save the Date</p>
           <p className="ec-date">{event.dateShort}</p>
@@ -49,9 +50,6 @@ export default function Envelope({ onOpen, onDone }) {
             {couple.groomShort} <span>&amp;</span> {couple.brideShort}
           </p>
           <p className="ec-place">Vengara · Malappuram</p>
-        </div>
-        <div className="env-photo">
-          <img src={photos.coupleBw} alt="" />
         </div>
 
         <div className="env-pocket" />

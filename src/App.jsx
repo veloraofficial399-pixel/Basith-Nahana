@@ -106,22 +106,11 @@ function OnceUponATime() {
           {couple.brideShort}
         </p>
         <p className="story-date">16 | 01 | 2027</p>
-        <div className="story-photos">
-          <figure>
-            <img src={photos.groomKid} alt={`${couple.groomShort} as a child`} loading="lazy" />
-            <figcaption>{couple.groomShort}</figcaption>
-          </figure>
-          <figure>
-            <img src={photos.brideKid} alt={`${couple.brideShort} as a child`} loading="lazy" />
-            <figcaption>{couple.brideShort}</figcaption>
-          </figure>
-        </div>
+        <figure className="story-photo">
+          <img src={photos.kidsTogether} alt={`Little ${couple.groomShort} and ${couple.brideShort}`} loading="lazy" />
+        </figure>
         <p className="story-line">Two little hearts, written for each other long before they met…</p>
       </div>
-      <figure className="polaroid rv d2">
-        <img src={photos.groomBaby} alt={`Baby ${couple.groomShort}`} loading="lazy" />
-        <figcaption>little {couple.groomShort}</figcaption>
-      </figure>
     </section>
   )
 }

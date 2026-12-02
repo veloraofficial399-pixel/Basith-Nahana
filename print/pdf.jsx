@@ -1,7 +1,7 @@
 // One-page PDF: main details only + a link to the digital invitation.
 import { createRoot } from 'react-dom/client'
 import { LaceFlap, Seal } from '../src/components/Ornaments.jsx'
-import { SITE_URL, couple, event, families, photos, text, venue } from '../src/data/wedding.js'
+import { SITE_URL, couple, event, families, text, venue } from '../src/data/wedding.js'
 import './pdf.css'
 
 const GEOM = { ax: -8, ay: 30, cx: 100, cy: 104 }
@@ -39,10 +39,6 @@ function Page() {
         <p className="venue-name">{venue.name}</p>
         <p className="venue-line">{venue.line}</p>
 
-        <div className="kids">
-          <img src={photos.groomKid} alt="" />
-          <img src={photos.brideKid} alt="" />
-        </div>
 
         <a className="cta" href={SITE_URL}>
           Click here to view the digital invitation&nbsp;&rsaquo;
