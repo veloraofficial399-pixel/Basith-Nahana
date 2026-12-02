@@ -243,6 +243,16 @@ p, h1, h2, figure { margin: 0; }
 .divider { width: 170px; height: 16px; color: var(--wine-2); display: block; margin: 22px auto; opacity: 0.8; }
 
 /* Hero */
+.flora { position: absolute; pointer-events: none; user-select: none; z-index: 0; height: auto; }
+.frame { z-index: 1; }
+.flora-hero-tr { top: 0; right: 0; width: min(62%, 330px); opacity: 0; }
+.flora-hero-bl { bottom: 0; left: 0; width: min(34%, 180px); opacity: 0; }
+.flora-close-bl { bottom: 0; left: 0; width: min(30%, 160px); }
+.flora-close-br { bottom: 0; right: 0; width: min(46%, 250px); }
+main.site.shown .flora-hero-tr { animation: floraIn 1.8s ease both 0.3s; }
+main.site.shown .flora-hero-bl { animation: floraIn 1.8s ease both 0.7s; }
+@keyframes floraIn { from { opacity: 0; } to { opacity: 1; } }
+.hero { overflow: hidden; }
 .hero { min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 28px 18px; }
 .frame {
   position: relative;
@@ -252,10 +262,6 @@ p, h1, h2, figure { margin: 0; }
   outline: 1px solid rgba(94, 22, 34, 0.3);
   outline-offset: -7px;
 }
-.hero-tulip { position: absolute; top: -6px; width: 34px; height: 80px; color: var(--wine-2); opacity: 0.75; }
-.hero-tulip.tl { left: 10px; transform: rotate(-14deg); }
-.hero-tulip.tr { right: 10px; }
-.hero-tulip.tr { transform: scaleX(-1) rotate(-14deg) !important; }
 .bismillah { font-size: 30px; }
 .hero .small-caps.muted { font-size: 11px; letter-spacing: 0.16em; margin-top: 2px; }
 .names { font-family: var(--script); font-weight: 400; color: var(--wine); line-height: 1.05; margin: 18px 0 14px; }
@@ -394,8 +400,8 @@ p, h1, h2, figure { margin: 0; }
 .dua-en { font-size: 21px; margin-top: 10px; }
 
 /* Closing */
-.closing { padding-bottom: 60px; }
-.closing-tulip { width: 40px; height: 92px; color: var(--wine-2); margin: 0 auto 18px; display: block; opacity: 0.8; }
+.closing { padding-top: 72px; padding-bottom: 170px; overflow: hidden; }
+.closing > *:not(.flora) { position: relative; z-index: 1; }
 .closing-line { font-size: 22px; font-style: italic; max-width: 380px; margin: 0 auto; }
 .closing-script { font-family: var(--script); font-size: 40px; color: var(--wine); margin-top: 22px; }
 .closing-fam { font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }

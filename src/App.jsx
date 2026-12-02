@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import Envelope from './components/Envelope.jsx'
-import { Divider, Tulip } from './components/Ornaments.jsx'
+import { Divider } from './components/Ornaments.jsx'
 import Credit from './Credit.jsx'
 import { couple, event, families, photos, text, venue } from './data/wedding.js'
 
@@ -73,9 +73,9 @@ function downloadIcs() {
 function Hero() {
   return (
     <section className="sec hero">
+      <img className="flora flora-hero-tr" src="/images/bn/flora-tr.webp" alt="" aria-hidden="true" />
+      <img className="flora flora-hero-bl" src="/images/bn/flora-bl.webp" alt="" aria-hidden="true" />
       <div className="frame">
-        <Tulip className="hero-tulip tl" />
-        <Tulip className="hero-tulip tr" flip />
         <p className="arabic bismillah rv">{text.bismillahAr}</p>
         <p className="small-caps muted rv d1">{text.bismillahEn}</p>
         <Divider className="rv d2" />
@@ -225,7 +225,8 @@ function Dua() {
 function Closing() {
   return (
     <section className="sec closing">
-      <Tulip className="closing-tulip" />
+      <img className="flora flora-close-bl" src="/images/bn/flora-bl.webp" alt="" aria-hidden="true" />
+      <img className="flora flora-close-br" src="/images/bn/flora-br.webp" alt="" aria-hidden="true" />
       <p className="closing-line rv">Your presence and duas are the greatest gift we could ask for.</p>
       <p className="closing-script rv d1">With love,</p>
       <p className="closing-fam rv d2">The families of {couple.groomShort} &amp; {couple.brideShort}</p>
