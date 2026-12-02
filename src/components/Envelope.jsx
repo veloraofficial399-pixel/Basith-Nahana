@@ -4,23 +4,24 @@ import { couple, event } from '../data/wedding.js'
 
 // Opening screen: burgundy lace envelope. Tap -> seal lifts, flap opens,
 // a "Save the Date" card slides out and grows into the first page of the invitation.
-export default function Envelope({ onOpen, onDone }) {
+export default function Envelope({ onOpen, onReveal, onDone }) {
   const [stage, setStage] = useState('closed') // closed -> opening -> out -> leaving
 
   useEffect(() => {
     if (stage === 'opening') {
-      const t = setTimeout(() => setStage('out'), 1500)
+      const t = setTimeout(() => setStage('out'), 550)
       return () => clearTimeout(t)
     }
     if (stage === 'out') {
-      const t = setTimeout(() => setStage('leaving'), 2600)
+      const t = setTimeout(() => setStage('leaving'), 650)
       return () => clearTimeout(t)
     }
     if (stage === 'leaving') {
-      const t = setTimeout(onDone, 1100)
+      onReveal?.()
+      const t = setTimeout(onDone, 550)
       return () => clearTimeout(t)
     }
-  }, [stage, onDone])
+  }, [stage, onReveal, onDone])
 
   const open = () => {
     if (stage !== 'closed') return

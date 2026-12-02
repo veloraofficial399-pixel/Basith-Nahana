@@ -254,10 +254,11 @@ function MusicToggle({ playing, onToggle }) {
 }
 
 export default function App() {
-  const [opened, setOpened] = useState(false)
+  const [opened, setOpened] = useState(false) // envelope removed
+  const [revealed, setRevealed] = useState(false) // first page starts showing (cross-fade under the envelope)
   const [playing, setPlaying] = useState(false)
   const audio = useRef(null)
-  useReveal(opened)
+  useReveal(revealed)
 
   useEffect(() => {
     document.documentElement.classList.toggle('locked', !opened)
@@ -275,6 +276,10 @@ export default function App() {
     if (a.paused) a.play().then(() => setPlaying(true)).catch(() => {})
     else (a.pause(), setPlaying(false))
   }
+  const reveal = useCallback(() => {
+    window.scrollTo(0, 0)
+    setRevealed(true)
+  }, [])
   const done = useCallback(() => {
     setOpened(true)
     window.scrollTo(0, 0)
@@ -283,8 +288,8 @@ export default function App() {
   return (
     <>
       <audio ref={audio} src="/audio/Thousand_years_instrument.mp3" loop preload="auto" />
-      {!opened && <Envelope onOpen={startMusic} onDone={done} />}
-      <main className={`site ${opened ? 'shown' : ''}`}>
+      {!opened && <Envelope onOpen={startMusic} onReveal={reveal} onDone={done} />}
+      <main className={`site ${revealed ? 'shown' : ''}`}>
         <Hero />
         <OnceUponATime />
         <Verse />
