@@ -33,7 +33,7 @@ function Countdown() {
     ['Seconds', Math.floor(diff / 1e3) % 60],
   ]
   return (
-    <div className="countdown" aria-label="Countdown to the Nikah">
+    <div className="countdown" aria-label="Countdown to the reception">
       {parts.map(([label, v]) => (
         <div key={label} className="cd-cell">
           <span className="cd-num">{String(v).padStart(2, '0')}</span>
@@ -44,7 +44,7 @@ function Countdown() {
   )
 }
 
-const calTitle = `Nikah of ${couple.groom} & ${couple.bride}`
+const calTitle = `Wedding Reception of ${couple.groom} & ${couple.bride}`
 const calDetails = `${event.dayLong}, ${event.dateLong}, ${event.time}. Map: ${venue.mapUrl}`
 const calLocation = `${venue.name}, ${venue.line}, ${venue.pin}`
 const utc = (iso) => new Date(iso).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '')
@@ -57,13 +57,13 @@ function downloadIcs() {
   const esc = (s) => s.replace(/([,;\\])/g, '\\$1')
   const ics = [
     'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Velora//Invitation//EN', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
-    'UID:basith-nahana-nikah@velora', `DTSTAMP:${utc(new Date().toISOString())}`,
+    'UID:basith-nahana-reception@velora', `DTSTAMP:${utc(new Date().toISOString())}`,
     `DTSTART:${utc(event.startISO)}`, `DTEND:${utc(event.endISO)}`,
     `SUMMARY:${esc(calTitle)}`, `LOCATION:${esc(calLocation)}`, `DESCRIPTION:${esc(calDetails)}`,
     'END:VEVENT', 'END:VCALENDAR',
   ].join('\r\n')
   const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }))
-  const a = Object.assign(document.createElement('a'), { href: url, download: 'basith-nahana-nikah.ics' })
+  const a = Object.assign(document.createElement('a'), { href: url, download: 'basith-nahana-reception.ics' })
   document.body.appendChild(a)
   a.click()
   a.remove()
@@ -79,7 +79,7 @@ function Hero() {
         <p className="arabic bismillah rv">{text.bismillahAr}</p>
         <p className="small-caps muted rv d1">{text.bismillahEn}</p>
         <Divider className="rv d2" />
-        <p className="kicker rv d2">The Nikah of</p>
+        <p className="kicker rv d2">The Wedding Reception of</p>
         <h1 className="names rv d3">
           <span>{couple.groomShort}</span>
           <span className="amp">&amp;</span>
@@ -131,12 +131,13 @@ function Invitation() {
   return (
     <section className="sec invite">
       <p className="invite-lead rv">
-        With the blessings of Almighty Allah, we joyfully request the honour of your presence at the Nikah of
+        With the blessings of Almighty Allah, we joyfully request the honour of your presence at the wedding reception of
       </p>
       <div className="person rv d1">
         <h2 className="person-name">{couple.groom}</h2>
         <p className="person-rel">{families.groom.relation}</p>
         <p className="person-parents">{families.groom.parents}</p>
+        <p className="person-grand">{families.groom.grand}</p>
         <p className="person-addr">{families.groom.address}</p>
       </div>
       <p className="with rv d2">with</p>
@@ -144,6 +145,8 @@ function Invitation() {
         <h2 className="person-name">{couple.bride}</h2>
         <p className="person-rel">{families.bride.relation}</p>
         <p className="person-parents">{families.bride.parents}</p>
+        <p className="person-grand">{families.bride.grand}</p>
+        <p className="person-addr">{families.bride.address}</p>
       </div>
     </section>
   )

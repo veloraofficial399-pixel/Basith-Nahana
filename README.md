@@ -1,6 +1,6 @@
-# Basith & Nahana · Nikah invitation
+# Basith & Nahana · Wedding reception invitation
 
-Digital nikah invitation for Mohammed Basith & Ayisha Nahana, Saturday 16 January 2027, Zubaida Park Auditorium, Vengara.
+Digital wedding reception invitation for Mohammed Basith & Ayisha Nahana, Saturday 16 January 2027, Zubaida Park Auditorium, Vengara.
 
 - Live: https://basith-nahana.velorain.workers.dev
 - Details: `src/data/wedding.js`

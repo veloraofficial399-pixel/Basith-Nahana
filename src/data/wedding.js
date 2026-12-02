@@ -12,17 +12,20 @@ export const couple = {
 export const families = {
   groom: {
     relation: 'Son of',
-    parents: 'Mr. Mujeeb Rahiman & Mrs. Beby',
+    parents: 'Mr. Mujeeb Rahiman & Mrs.\u00a0Rukkiya\u00a0(Baby)',
+    grand: 'Grandson of Mr. Muhammed Kutty',
     address: 'Light House, Kolappuram P.O., A.R. Nagar',
   },
   bride: {
     relation: 'Daughter of',
-    parents: 'Mr. Salim & Mrs. Raihanath',
+    parents: 'Mr. Salim M.K & Mrs. Raihanath T',
+    grand: 'Granddaughter of Mr. Muhammed Haji M.K',
+    address: 'Mangattu Kizhakkethodi, Pullipparamba, Chelembra',
   },
 }
 
 export const event = {
-  title: 'Nikah',
+  title: 'Wedding Reception',
   startISO: '2027-01-16T10:00:00+05:30',
   endISO: '2027-01-16T14:00:00+05:30',
   dayLong: 'Saturday',
@@ -57,6 +60,6 @@ export const text = {
 }
 
 export const photos = {
-  kidsTogether: '/images/bn/kids-together.webp',
+  kidsTogether: '/images/bn/kids-real-bw.webp',
   couple: '/images/bn/couple-cartoon.webp',
 }

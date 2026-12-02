@@ -14,7 +14,7 @@ function Page() {
           <LaceFlap geom={GEOM} viewH={130} scale={0.62} />
         </div>
         <p className="bis">{text.bismillahAr}</p>
-        <p className="kick">The Nikah of</p>
+        <p className="kick">The Wedding Reception of</p>
         <Seal initials={couple.monogram} className="pdf-seal" />
       </header>
 
@@ -23,11 +23,19 @@ function Page() {
         <p className="rel">
           S/o {families.groom.parents}
           <br />
+          {families.groom.grand}
+          <br />
           <span>{families.groom.address}</span>
         </p>
         <p className="amp">&amp;</p>
         <h1 className="name">{couple.bride}</h1>
-        <p className="rel">D/o {families.bride.parents}</p>
+        <p className="rel">
+          D/o {families.bride.parents}
+          <br />
+          {families.bride.grand}
+          <br />
+          <span>{families.bride.address}</span>
+        </p>
 
         <div className="date">
           <span className="side">{event.dayLong}</span>

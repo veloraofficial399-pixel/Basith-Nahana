@@ -284,7 +284,7 @@ main.site.shown .flora-hero-bl { animation: floraIn 1.2s ease both 0.4s; }
 .story-names span { display: block; font-size: 28px; color: var(--wine-2); }
 .story-date { font-size: 17px; letter-spacing: 0.24em; margin: 14px 0 22px; color: #2b1418; }
 .story-photo { background: #1d1a19; padding: 8px; }
-.story-photo img { width: 100%; aspect-ratio: 940 / 790; object-fit: cover; }
+.story-photo img { width: 100%; aspect-ratio: 1199 / 1312; object-fit: cover; }
 .story-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; background: #1d1a19; padding: 8px; }
 .story-photos figure { position: relative; }
 .story-photos img { width: 100%; aspect-ratio: 3 / 4.2; object-fit: cover; object-position: 50% 30%; filter: contrast(1.02); }
@@ -330,6 +330,7 @@ main.site.shown .flora-hero-bl { animation: floraIn 1.2s ease both 0.4s; }
 .person-name { font-family: var(--script); font-weight: 400; font-size: 46px; line-height: 1.15; color: var(--wine); }
 .person-rel { font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
 .person-parents { font-size: 21px; font-weight: 500; margin-top: 2px; }
+.person-grand { font-size: 17px; margin-top: 2px; }
 .person-addr { font-size: 16px; font-style: italic; color: var(--muted); }
 .with { font-family: var(--script); font-size: 34px; color: var(--wine-2); margin: 20px 0 14px; }
 

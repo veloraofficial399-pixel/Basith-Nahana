@@ -44,7 +44,7 @@ export default function Envelope({ onOpen, onReveal, onDone }) {
 
         <div className="env-card">
           <p className="ec-bis">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-          <p className="ec-kicker">The Nikah of</p>
+          <p className="ec-kicker">Wedding Reception</p>
           <p className="ec-save">Save the Date</p>
           <p className="ec-date">{event.dateShort}</p>
           <p className="ec-names">
