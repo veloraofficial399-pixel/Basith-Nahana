@@ -1,0 +1,62 @@
+@page { size: 148mm 210mm; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+p, h1 { margin: 0; }
+.page {
+  width: 148mm;
+  height: 210mm;
+  overflow: hidden;
+  position: relative;
+  background: #f6efe4 url('/images/bn/paper-ivory.webp');
+  background-size: 120mm;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: #4a1520;
+  text-align: center;
+}
+.page::after {
+  content: '';
+  position: absolute;
+  inset: 5mm;
+  border: 0.35mm solid rgba(94, 22, 34, 0.55);
+  outline: 0.25mm solid rgba(94, 22, 34, 0.3);
+  outline-offset: -1.6mm;
+  pointer-events: none;
+}
+.top { position: relative; height: 82mm; container-type: inline-size; }
+.lace { position: absolute; left: 0; right: 0; top: 0; aspect-ratio: 200 / 130; }
+.lace .lace-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.bis { position: relative; padding-top: 9mm; font-family: 'Amiri', serif; direction: rtl; font-size: 17pt; color: #f0d6d2; }
+.kick { position: relative; margin-top: 2.5mm; font-size: 8pt; letter-spacing: 0.34em; text-transform: uppercase; color: #e8c4bf; }
+.pdf-seal.seal { position: absolute; width: 17mm; aspect-ratio: 100 / 124; left: 50%; top: 68mm; transform: translate(-50%, -50%); filter: drop-shadow(0 0.6mm 1mm rgba(20, 0, 5, 0.55)); }
+.pdf-seal .seal-mono { position: absolute; left: 0; right: 0; top: 54%; transform: translateY(-50%); font-size: 9pt; letter-spacing: 0.08em; color: #fff6f4; font-weight: 500; text-shadow: 0 0.2mm 0.3mm rgba(110, 30, 45, 0.6); }
+.pdf-seal .seal-mono i { font-family: 'Pinyon Script', cursive; font-style: normal; font-size: 1.4em; margin: 0 0.1em; }
+.pdf-seal svg { width: 100%; height: 100%; display: block; }
+
+.body { padding: 0 14mm; margin-top: -1mm; }
+.name { font-family: 'Pinyon Script', cursive; font-weight: 400; font-size: 25pt; line-height: 1.12; color: #5e1622; }
+.rel { font-size: 9.5pt; line-height: 1.35; margin-top: 0.6mm; }
+.rel span { font-style: italic; color: #8a5a60; }
+.amp { font-family: 'Pinyon Script', cursive; font-size: 19pt; color: #7a2331; line-height: 1.1; margin: 1mm 0 0.5mm; }
+.date { display: flex; align-items: center; justify-content: center; gap: 4mm; margin-top: 4.5mm; }
+.side { font-size: 7.6pt; letter-spacing: 0.24em; text-transform: uppercase; border-top: 0.25mm solid rgba(94, 22, 34, 0.45); border-bottom: 0.25mm solid rgba(94, 22, 34, 0.45); padding: 1.2mm 0; min-width: 27mm; }
+.big { font-size: 30pt; line-height: 1; font-weight: 500; color: #5e1622; }
+.time { font-family: 'Pinyon Script', cursive; font-size: 16pt; color: #5e1622; margin-top: 0.8mm; }
+.venue-name { font-size: 11.5pt; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin-top: 2.4mm; color: #5e1622; }
+.venue-line { font-size: 9.5pt; font-style: italic; color: #8a5a60; }
+.kids { display: flex; justify-content: center; gap: 1.2mm; margin: 3.2mm auto 0; background: #1d1a19; padding: 1.2mm; width: max-content; }
+.kids img { width: 16.5mm; height: 21.5mm; object-fit: cover; object-position: 50% 30%; display: block; }
+.cta {
+  display: inline-block;
+  margin-top: 3.6mm;
+  padding: 2.4mm 6mm;
+  border-radius: 10mm;
+  background: #5e1622;
+  color: #f6efe4;
+  text-decoration: none;
+  font-size: 8.6pt;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.url { display: block; margin-top: 1.6mm; font-size: 7.6pt; color: #8a5a60; text-decoration: none; letter-spacing: 0.04em; }

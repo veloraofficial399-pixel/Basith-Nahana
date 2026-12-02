@@ -1,7 +1,10 @@
-# Velora demo template A2
+# Basith & Nahana · Nikah invitation
 
-Sample wedding e-invitation made by [Velora](https://wa.me/917025423395). All names, dates, venues and photos in this demo are fictional.
+Digital nikah invitation for Mohammed Basith & Ayisha Nahana, Saturday 16 January 2027, Zubaida Park Auditorium, Vengara.
 
-- Live demo: https://velora-demo-a2.pages.dev
-- Built with Vite. Run locally: `npm install && npm run dev`
-- Want an invitation like this for your wedding? Message us on WhatsApp: +91 70254 23395
+- Live: https://basith-nahana.velorain.workers.dev
+- Details: `src/data/wedding.js`
+- Run locally: `npm install && npm run dev`
+- Deploy: `npm run build && npx wrangler deploy`
+
+Crafted by Velora.
