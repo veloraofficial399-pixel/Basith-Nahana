@@ -58,5 +58,5 @@ export const text = {
 
 export const photos = {
   kidsTogether: '/images/bn/kids-together.webp',
-  couple: '/images/bn/couple.webp',
+  couple: '/images/bn/couple-cartoon.webp',
 }
