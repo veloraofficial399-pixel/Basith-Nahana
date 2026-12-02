@@ -42,7 +42,7 @@ p, h1, h2, figure { margin: 0; }
   background-size: 300px;
   cursor: pointer;
   outline: none;
-  transition: opacity 0.5s ease, transform 0.55s ease;
+  transition: opacity 0.75s ease, transform 0.8s ease;
   overflow: hidden;
 }
 .envelope-screen.is-leaving { opacity: 0; transform: scale(1.06); pointer-events: none; }
@@ -84,7 +84,7 @@ p, h1, h2, figure { margin: 0; }
     var(--wine-deep) var(--paper-wine);
   background-size: auto, auto, 110cqw;
   opacity: 0;
-  transition: opacity 0.3s ease 0.1s;
+  transition: opacity 0.45s ease 0.2s;
 }
 .is-opening .env-liner, .is-out .env-liner, .is-leaving .env-liner { opacity: 1; }
 .env-pocket {
@@ -99,7 +99,7 @@ p, h1, h2, figure { margin: 0; }
   inset: 0;
   transform-origin: 50% 0;
   transform-style: preserve-3d;
-  transition: transform 0.6s cubic-bezier(0.55, 0.05, 0.3, 1) 0.08s, opacity 0.25s ease 0.4s;
+  transition: transform 0.9s cubic-bezier(0.55, 0.05, 0.3, 1) 0.15s, opacity 0.35s ease 0.65s;
   pointer-events: none;
 }
 .lace-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
@@ -112,7 +112,7 @@ p, h1, h2, figure { margin: 0; }
   right: 0;
   text-align: center;
   color: var(--rose-2);
-  transition: opacity 0.25s ease, transform 0.35s ease;
+  transition: opacity 0.4s ease, transform 0.5s ease;
   pointer-events: none;
 }
 .is-opening .env-text, .is-out .env-text, .is-leaving .env-text { opacity: 0; transform: translateY(-4cqh); }
@@ -135,7 +135,7 @@ p, h1, h2, figure { margin: 0; }
   top: 65.5%;
   transform: translate(-50%, -50%);
   filter: drop-shadow(0 3px 5px rgba(20, 0, 5, 0.55));
-  transition: transform 0.4s cubic-bezier(0.3, 0.7, 0.2, 1), opacity 0.3s ease 0.05s;
+  transition: transform 0.6s cubic-bezier(0.3, 0.7, 0.2, 1), opacity 0.45s ease 0.1s;
 }
 .seal::before {
   content: '';
@@ -198,7 +198,7 @@ p, h1, h2, figure { margin: 0; }
   color: var(--wine);
   text-align: center;
   padding: 5cqh 4cqw 0;
-  transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+  transition: transform 0.95s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 .env-card::before {
   content: '';
@@ -215,11 +215,11 @@ p, h1, h2, figure { margin: 0; }
 .ec-date { font-size: 6cqw; letter-spacing: 0.08em; margin: 0.4cqh 0 1.4cqh; font-weight: 500; }
 .ec-place { font-size: 2.6cqw; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted); margin-top: 0.8cqh; }
 .is-out .env-card { transform: translateY(-38cqh); }
-.is-leaving .env-card { transform: translateY(-38cqh) scale(1.35); opacity: 0; transition: transform 0.55s ease, opacity 0.45s ease; }
+.is-leaving .env-card { transform: translateY(-38cqh) scale(1.4); opacity: 0; transition: transform 0.8s ease, opacity 0.65s ease 0.1s; }
 .ec-bis { font-family: var(--arabic); direction: rtl; font-size: 5.4cqw; line-height: 1.6; color: var(--wine); margin: -1.5cqh 0 0.6cqh; }
 
 /* ---------------- Site ---------------- */
-.site { opacity: 0; transition: opacity 0.45s ease; overflow-x: hidden; }
+.site { opacity: 0; transition: opacity 0.65s ease; overflow-x: hidden; }
 .site.shown { opacity: 1; }
 .sec {
   position: relative;
@@ -249,8 +249,8 @@ p, h1, h2, figure { margin: 0; }
 .flora-hero-bl { bottom: 0; left: 0; width: min(34%, 180px); opacity: 0; }
 .flora-close-bl { bottom: 0; left: 0; width: min(30%, 160px); }
 .flora-close-br { bottom: 0; right: 0; width: min(46%, 250px); }
-main.site.shown .flora-hero-tr { animation: floraIn 0.9s ease both 0.1s; }
-main.site.shown .flora-hero-bl { animation: floraIn 0.9s ease both 0.25s; }
+main.site.shown .flora-hero-tr { animation: floraIn 1.2s ease both 0.2s; }
+main.site.shown .flora-hero-bl { animation: floraIn 1.2s ease both 0.4s; }
 @keyframes floraIn { from { opacity: 0; } to { opacity: 1; } }
 .hero { overflow: hidden; }
 .hero { min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 28px 18px; }
@@ -439,11 +439,11 @@ main.site.shown .flora-hero-bl { animation: floraIn 0.9s ease both 0.25s; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
 /* first page appears fast */
-.hero .rv { transition-duration: 0.5s; }
-.hero .d1 { transition-delay: 0.05s; }
-.hero .d2 { transition-delay: 0.1s; }
-.hero .d3 { transition-delay: 0.15s; }
-.hero .d4 { transition-delay: 0.2s; }
+.hero .rv { transition-duration: 0.7s; }
+.hero .d1 { transition-delay: 0.08s; }
+.hero .d2 { transition-delay: 0.16s; }
+.hero .d3 { transition-delay: 0.24s; }
+.hero .d4 { transition-delay: 0.32s; }
 
 @media (prefers-reduced-motion: reduce) {
   .rv { opacity: 1; transform: none; transition: none; }

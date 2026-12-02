@@ -287,7 +287,7 @@ export default function App() {
 
   return (
     <>
-      <audio ref={audio} src="/audio/Thousand_years_instrument.mp3" loop preload="auto" />
+      <audio ref={audio} src="/audio/zariya.mp3" loop preload="auto" />
       {!opened && <Envelope onOpen={startMusic} onReveal={reveal} onDone={done} />}
       <main className={`site ${revealed ? 'shown' : ''}`}>
         <Hero />

@@ -9,16 +9,16 @@ export default function Envelope({ onOpen, onReveal, onDone }) {
 
   useEffect(() => {
     if (stage === 'opening') {
-      const t = setTimeout(() => setStage('out'), 550)
+      const t = setTimeout(() => setStage('out'), 950)
       return () => clearTimeout(t)
     }
     if (stage === 'out') {
-      const t = setTimeout(() => setStage('leaving'), 650)
+      const t = setTimeout(() => setStage('leaving'), 1250)
       return () => clearTimeout(t)
     }
     if (stage === 'leaving') {
       onReveal?.()
-      const t = setTimeout(onDone, 550)
+      const t = setTimeout(onDone, 800)
       return () => clearTimeout(t)
     }
   }, [stage, onReveal, onDone])
