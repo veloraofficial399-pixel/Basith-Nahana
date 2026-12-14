@@ -327,7 +327,7 @@ main.site.shown .flora-hero-bl { animation: floraIn 1.2s ease both 0.4s; }
 
 /* Invitation */
 .invite-lead { font-size: 20px; font-style: italic; line-height: 1.55; max-width: 420px; margin: 0 auto 30px; }
-.person-name { font-family: var(--script); font-weight: 400; font-size: 46px; line-height: 1.15; color: var(--wine); }
+.person-name { font-family: var(--script); font-weight: 400; font-size: clamp(30px, 9.3vw, 46px); white-space: nowrap; line-height: 1.15; color: var(--wine); }
 .person-rel { font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
 .person-parents { font-size: 21px; font-weight: 500; margin-top: 2px; }
 .person-grand { font-size: 17px; margin-top: 2px; }

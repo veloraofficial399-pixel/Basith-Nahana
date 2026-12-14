@@ -2,7 +2,7 @@
 export const SITE_URL = 'https://basith-nahana.velorain.workers.dev'
 
 export const couple = {
-  groom: 'Mohammed Basith',
+  groom: 'Mohammed Basith KT',
   groomShort: 'Basith',
   bride: 'Ayisha Nahana',
   brideShort: 'Nahana',
@@ -12,9 +12,9 @@ export const couple = {
 export const families = {
   groom: {
     relation: 'Son of',
-    parents: 'Mr. Mujeeb Rahiman & Mrs.\u00a0Rukkiya\u00a0(Baby)',
-    grand: 'Grandson of Mr. Muhammed Kutty',
-    address: 'Light House, Kolappuram P.O., A.R. Nagar',
+    parents: 'Mr. Mujeeb Rahiman KT\u00a0(Manu) & Mrs.\u00a0Rukkiya\u00a0(Baby)',
+    grand: 'Grandson of Mr. Muhammed Kutty\u00a0(Valliyappu)',
+    address: 'Kazhugum Thottathil, Kolappuram P.O., A.R. Nagar',
   },
   bride: {
     relation: 'Daughter of',
